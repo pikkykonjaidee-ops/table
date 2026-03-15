@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตารางสอนระดับพรีเมียม</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ตารางเรียนประจำภาคเรียน</h1>
+            <p class="subtitle">ชั้นมัธยมศึกษาปีที่ 6/1 | ปีการศึกษา 2568</p>
+        </header>
+
+        <div class="timetable-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="time-header">วัน / เวลา</th>
+                        <th>08:30 - 09:30</th>
+                        <th>09:30 - 10:30</th>
+                        <th>10:30 - 11:30</th>
+                        <th>11:30 - 12:30</th>
+                        <th>12:30 - 13:30</th>
+                        <th>13:30 - 14:30</th>
+                        <th>14:30 - 15:30</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Monday -->
+                    <tr id="day-1">
+                        <td class="day-label day-mon">จันทร์</td>
+                        <td>
+                            <div class="subject-card subject-mon">
+                                <span class="subject-name">คณิตศาสตร์</span>
+                                <span class="teacher-name">ครูสมชาย</span>
+                                <span class="room-number">ห้อง 421</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-mon">
+                                <span class="subject-name">ภาษาอังกฤษ</span>
+                                <span class="teacher-name">T. Robert</span>
+                                <span class="room-number">ห้อง 612</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-mon">
+                                <span class="subject-name">ภาษาไทย</span>
+                                <span class="teacher-name">ครูพรเพ็ญ</span>
+                                <span class="room-number">ห้อง 315</span>
+                            </div>
+                        </td>
+                        <td rowspan="1" style="vertical-align: middle; text-align: center; color: var(--text-dim); font-style: italic; background: rgba(255,255,255,0.02); border-radius: 12px;">
+                            พักเที่ยง
+                        </td>
+                        <td>
+                            <div class="subject-card subject-mon">
+                                <span class="subject-name">ฟิสิกส์</span>
+                                <span class="teacher-name">ครูวิชัย</span>
+                                <span class="room-number">Lab 1</span>
+                            </div>
+                        </td>
+                        <td colspan="2">
+                            <div class="subject-card subject-mon">
+                                <span class="subject-name">โครงงานวิทยาศาสตร์</span>
+                                <span class="teacher-name">ครูวิชัย</span>
+                                <span class="room-number">Lab 1</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Tuesday -->
+                    <tr id="day-2">
+                        <td class="day-label day-tue">อังคาร</td>
+                        <td>
+                            <div class="subject-card subject-tue">
+                                <span class="subject-name">ชีววิทยา</span>
+                                <span class="teacher-name">ครูสายใจ</span>
+                                <span class="room-number">Lab 3</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-tue">
+                                <span class="subject-name">ชีววิทยา</span>
+                                <span class="teacher-name">ครูสายใจ</span>
+                                <span class="room-number">Lab 3</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-tue">
+                                <span class="subject-name">สังคมศึกษา</span>
+                                <span class="teacher-name">ครูปราณี</span>
+                                <span class="room-number">ห้อง 211</span>
+                            </div>
+                        </td>
+                        <td style="vertical-align: middle; text-align: center; color: var(--text-dim); font-style: italic; background: rgba(255,255,255,0.02); border-radius: 12px;">
+                            พักเที่ยง
+                        </td>
+                        <td>
+                            <div class="subject-card subject-tue">
+                                <span class="subject-name">คณิตศาสตร์</span>
+                                <span class="teacher-name">ครูสมชาย</span>
+                                <span class="room-number">ห้อง 421</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-tue">
+                                <span class="subject-name">พละศึกษา</span>
+                                <span class="teacher-name">ครูมานะ</span>
+                                <span class="room-number">สนามใหญ่</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-tue">
+                                <span class="subject-name">แนะแนว</span>
+                                <span class="teacher-name">ครูวิไล</span>
+                                <span class="room-number">ห้องแนะแนว</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Wednesday -->
+                    <tr id="day-3">
+                        <td class="day-label day-wed">พุธ</td>
+                        <td>
+                            <div class="subject-card subject-wed">
+                                <span class="subject-name">เคมี</span>
+                                <span class="teacher-name">ครูประภา</span>
+                                <span class="room-number">Lab 2</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-wed">
+                                <span class="subject-name">เคมี</span>
+                                <span class="teacher-name">ครูประภา</span>
+                                <span class="room-number">Lab 2</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-wed">
+                                <span class="subject-name">ภาษาอังกฤษ</span>
+                                <span class="teacher-name">T. Robert</span>
+                                <span class="room-number">ห้อง 612</span>
+                            </div>
+                        </td>
+                        <td style="vertical-align: middle; text-align: center; color: var(--text-dim); font-style: italic; background: rgba(255,255,255,0.02); border-radius: 12px;">
+                            พักเที่ยง
+                        </td>
+                        <td>
+                            <div class="subject-card subject-wed">
+                                <span class="subject-name">ศิลปะ</span>
+                                <span class="teacher-name">ครูอำนาจ</span>
+                                <span class="room-number">ห้องศิลปะ</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-wed">
+                                <span class="subject-name">ประวัติศาสตร์</span>
+                                <span class="teacher-name">ครูปราณี</span>
+                                <span class="room-number">ห้อง 211</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-wed">
+                                <span class="subject-name">กิจกรรมอิสระ</span>
+                                <span class="teacher-name">-</span>
+                                <span class="room-number">-</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Thursday -->
+                    <tr id="day-4">
+                        <td class="day-label day-thu">พฤหัสบดี</td>
+                        <td>
+                            <div class="subject-card subject-thu">
+                                <span class="subject-name">คอมพิวเตอร์</span>
+                                <span class="teacher-name">ครูสมพงษ์</span>
+                                <span class="room-number">ห้อง Com 1</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-thu">
+                                <span class="subject-name">คอมพิวเตอร์</span>
+                                <span class="teacher-name">ครูสมพงษ์</span>
+                                <span class="room-number">ห้อง Com 1</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-thu">
+                                <span class="subject-name">คณิตศาสตร์</span>
+                                <span class="teacher-name">ครูสมชาย</span>
+                                <span class="room-number">ห้อง 421</span>
+                            </div>
+                        </td>
+                        <td style="vertical-align: middle; text-align: center; color: var(--text-dim); font-style: italic; background: rgba(255,255,255,0.02); border-radius: 12px;">
+                            พักเที่ยง
+                        </td>
+                        <td>
+                            <div class="subject-card subject-thu">
+                                <span class="subject-name">ฟิสิกส์</span>
+                                <span class="teacher-name">ครูวิชัย</span>
+                                <span class="room-number">ห้อง 522</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-thu">
+                                <span class="subject-name">ฟิสิกส์</span>
+                                <span class="teacher-name">ครูวิชัย</span>
+                                <span class="room-number">ห้อง 522</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-thu">
+                                <span class="subject-name">ชุมนุม</span>
+                                <span class="teacher-name">-</span>
+                                <span class="room-number">-</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Friday -->
+                    <tr id="day-5">
+                        <td class="day-label day-fri">ศุกร์</td>
+                        <td>
+                            <div class="subject-card subject-fri">
+                                <span class="subject-name">ภาษาไทย</span>
+                                <span class="teacher-name">ครูพรเพ็ญ</span>
+                                <span class="room-number">ห้อง 315</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-fri">
+                                <span class="subject-name">สังคมศึกษา</span>
+                                <span class="teacher-name">ครูปราณี</span>
+                                <span class="room-number">ห้อง 211</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-fri">
+                                <span class="subject-name">ดนตรี</span>
+                                <span class="teacher-name">ครูสมโภช</span>
+                                <span class="room-number">ห้องดนตรี</span>
+                            </div>
+                        </td>
+                        <td style="vertical-align: middle; text-align: center; color: var(--text-dim); font-style: italic; background: rgba(255,255,255,0.02); border-radius: 12px;">
+                            พักเที่ยง
+                        </td>
+                        <td>
+                            <div class="subject-card subject-fri">
+                                <span class="subject-name">ภาษาอังกฤษ</span>
+                                <span class="teacher-name">T. Robert</span>
+                                <span class="room-number">ห้อง 612</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-fri">
+                                <span class="subject-name">ลดเวลาเรียน</span>
+                                <span class="teacher-name">-</span>
+                                <span class="room-number">-</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="subject-card subject-fri">
+                                <span class="subject-name">โฮมรูม</span>
+                                <span class="teacher-name">ครูประจำชั้น</span>
+                                <span class="room-number">ห้อง 6/1</span>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
